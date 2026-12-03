@@ -789,9 +789,10 @@
             });
 
             /* ---------- инициализация ---------- */
-            var savedUrl = norm(load(LS_URL) || '');
+            var initialUrl = load(LS_URL) || 'http://torrstream.online';
+            var savedUrl = norm(initialUrl);
             var savedAuto = load(LS_AUTO);
-            urlInput.value = load(LS_URL) || '';
+            urlInput.value = initialUrl;
             autoOn = (savedAuto === '1');
             applyAuto();
 
